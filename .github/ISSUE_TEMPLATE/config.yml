@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Help and common questions
+    url: https://xiangyu-sun.github.io/jieqi24-support/support.html
+    about: "Answers to common questions about 24 Solar Terms. Your question may already be answered there."
+  - name: Privacy policy
+    url: https://xiangyu-sun.github.io/jieqi24-support/privacy.html
+    about: "What 24 Solar Terms does and doesn't collect (nothing)."
