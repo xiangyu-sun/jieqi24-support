@@ -2,7 +2,7 @@
 
 # Privacy Policy — 24 Solar Terms · 二十四節氣
 
-**Last updated: November 15, 2026**
+**Last updated: December 22, 2026**
 
 24 Solar Terms · 二十四節氣 is built by Xiangyu Sun. **24 Solar Terms · 二十四節氣 collects no data.** It makes no network calls, has no analytics and has no accounts. All calculations, including solar term times and the Sky scene, run on your device, and the app works offline.
 
@@ -29,7 +29,7 @@ The only thing the app stores is your time-zone preference (China Standard Time 
 - No tracking across other companies' apps or websites (declared to Apple as "Data Not Collected")
 - No account creation or login required
 - No data sent to any server
-- No in-app purchases or subscriptions: the app is free
+- No in-app purchases or subscriptions: the app is a one-time purchase from the App Store
 
 ## Deleting your data
 
@@ -45,7 +45,7 @@ Deleting the app removes everything it stored on your device.
 
 - 本 App **不收集任何資料**：沒有網絡請求、沒有統計分析、沒有帳號。所有計算都在裝置上完成，離線可用。
 - 唯一儲存的是時區偏好（北京時間或裝置時區），保存在本機 UserDefaults，不會上傳；刪除 App 後即清除。
-- 免費，沒有 App 內購買或訂閱，沒有廣告，不追蹤。
+- 在 App Store 一次購買，沒有 App 內購買或訂閱，沒有廣告，不追蹤。
 - 本 App 不收集任何数据：无网络请求、无统计分析、无账号；唯一存储的是本机上的时区偏好，不会上传。
 
 ---
