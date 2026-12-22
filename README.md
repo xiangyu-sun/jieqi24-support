@@ -2,7 +2,7 @@
 
 # 24 Solar Terms · 二十四節氣 – Support
 
-Bug reports and feature requests for **24 Solar Terms · 二十四節氣 – Chinese seasons & the Sun**.
+Bug reports and feature requests for **24 Solar Terms · 二十四節氣 – Chinese seasons & the Sun** on the [App Store](https://apps.apple.com/app/id6835148488).
 
 - **Website** → https://xiangyu-sun.github.io/jieqi24-support/
 - **Help and common questions** → https://xiangyu-sun.github.io/jieqi24-support/support.html
